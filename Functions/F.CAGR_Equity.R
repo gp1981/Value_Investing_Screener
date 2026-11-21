@@ -53,9 +53,6 @@ CAGR_Equity <- function(df){
       CAGR.full.Equity = ifelse(years_elapsed > 0,
                                 (full_equity / first_totalStockholdersEquity)^(1 / years_elapsed) - 1,
                                 NA_real_), # Avoid divide-by-zero for the first quarter
-      CAGR.full.Equity_noDebt = ifelse(years_elapsed > 0,
-                                       (full_equity_noDebt / first_totalStockholdersEquity)^(1 / years_elapsed) - 1,
-                                       NA_real_), # Avoid divide-by-zero for the first quarter
       CAGR.full.Equity_netIncome = ifelse(years_elapsed > 0,
                                        (full_equity_netIncome / first_totalStockholdersEquity)^(1 / years_elapsed) - 1,
                                        NA_real_) # Avoid divide-by-zero for the first quarter
